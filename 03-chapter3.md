@@ -22,7 +22,7 @@ I zoomed out on my minimap and stopped smiling. Then I zoomed out some more. And
 
 "Done."
 
-**New Purchase: Class 0 Hoverboard**
+**New Purchase: Class 0 Hoverboard**  
 **Points reduced to... 5**
 
 ---
@@ -167,7 +167,7 @@ Ominous. Making enemies was something I could live with. I just hoped I didn't n
 
 "Do it."
 
-**Points increased to... 1382**
+**Points increased to... 1382**  
 **Tokens increased to... 1**
 
 What. A full thousand points? Tokens were awarded for- Oh.

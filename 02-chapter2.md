@@ -64,9 +64,9 @@ I thought about the Simurgh victims. A chill went down my spine.
 
 *As you wish.*
 
-**Class I Sensors unlocked!**
-**New Purchase: Class 0 Armor (Torso)**
-**New Purchase: Class 0 AI Assistance**
+**Class I Sensors unlocked!**  
+**New Purchase: Class 0 Armor (Torso)**  
+**New Purchase: Class 0 AI Assistance**  
 **Points reduced to... 5**
 
 The owner's manual for my brand new Daewoo Precision Industries Universal Sporting Automatic Shotgun 12 gauge, Mark II had noted that the price included Class I forward-facing sensors, but locked down to Class 0 levels until I bought the appropriate catalog. The difference was small but important: instead of pointing it at every single object I found and waiting one full second each until it confirmed whether or not it was a Model Nine in disguise, the effect would be near instant. I could just wave it around and get a beep when it did find one. I could move *so* much faster.

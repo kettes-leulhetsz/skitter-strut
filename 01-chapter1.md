@@ -30,8 +30,8 @@ Nothing happened.
 
 Oh. "Go ahead."
 
-**Class I Medical Utilities unlocked!**
-**New Purchase: Class I WoundStop**
+**Class I Medical Utilities unlocked!**  
+**New Purchase: Class I WoundStop**  
 **Points reduced to... 75**
 
 A plain wooden box appeared right next to my good hand.
